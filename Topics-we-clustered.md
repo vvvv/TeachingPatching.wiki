@@ -1,4 +1,4 @@
-![](/photos/IMG_20191026_200058.jpg)
+![](https://raw.githubusercontent.com/vvvv/TeachingPatching/master/photos/IMG_20191026_200058.jpg)
 
 
 # Main Target Groups
