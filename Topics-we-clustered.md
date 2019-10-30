@@ -1,4 +1,4 @@
-![](photos/IMG_20191026_200058.jpg)
+![](/photos/IMG_20191026_200058.jpg)
 
 
 # Main Target Groups
