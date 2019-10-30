@@ -11,7 +11,7 @@ The first Teaching Patching Conference happende on October 26th and 27th at NODE
 * Florian Kühnle - FH Bielefeld: Professur Interactive Environments 
 * Katharina Mayrhofer (kathi) - University for Arts and Design, Linz 
 * David Brüll (david) - Studio Brüll / NODE
-* Stefan Kraus - MXZEHN 
+* Stefan Kraus - MXZEHN !
 * Amir Bastan (baxtan) - Creative Robotics at the University for Arts and Design, Linz 
 * Julian Jungel (clockdivider) - Hochschule für Schauspielkunst Ernst Busch, Berlin
 * Randal Vazquez (ravazquez) 
