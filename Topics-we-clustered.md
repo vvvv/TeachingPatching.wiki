@@ -87,3 +87,31 @@
 * What's missing that makes us use other software?
 * What makes vvvv future-proof?
 * Identify current problematic practices
+
+----
+
+# Why is vvvv fancy
+
+# Structure Generated Content
+* How to organize user generated content
+* ???
+* ???
+* ??? of contributions. E.g. "which DOF effect should I take?"
+* Central place for contributions store? (where to find stuff?)
+
+# Suggestions for a better UX to onboard people
+* UI Overlayer for learning
+* What is needed to engage people? What makes them stay?
+* Do you think a helping layer/node in gamma makes sense? What could it highlight?
+* How (track???) user hebaviours -> key for better UX
+* How to improve on (visibility???)/(inclusiveness???) - Lang/Toolkit
+* Blank ???
+* Add another explanation layer to the (HDE???) How? (Overlay?)
+
+# Creating tutorials+HowTo+Webinar
+* ???
+* ???
+* Gamma workshops - could they be online? How can we spread knowledge outside of ???
+* Create tutorial template
+* How do we encourage people to teach?
+* Video tut's - short, concise, small to medium topics (no big topics)
