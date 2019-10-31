@@ -64,3 +64,26 @@
 * ??? vvvv.org
 * ???
 * Access to vvvv website/installation
+
+----
+# Ungrouped
+* How to explain that vvvv is better suited for the hard real-world problem XY than another shiny tool?
+* Workshops at other institutions (theatre schools, film schools)
+* Golden Quad - Short term ninja trainings
+* Visual Variables+Code
+
+# Node browser
+* Improve vvvv gamma nodebrowser (less same names?)
+* UI Improvement: Nodebrowser
+* UI Improvement: Package manager
+* How to save the If region?
+* Editor UI improvements: Regions
+* How to design and explain If/Foreach (Accumulator, Keep, Index) better?
+
+# Difficulties With Gamma
+* Different ???. ??? | ?? Operating Systems
+* Identify current tool limitations (regarding education)
+* What makes gamma hard to learn?
+* What's missing that makes us use other software?
+* What makes vvvv future-proof?
+* Identify current problematic practices
