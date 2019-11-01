@@ -4,7 +4,6 @@ The first Teaching Patching Conference happende on October 26th and 27th at NODE
 
 ## Participants:
 
-* Joreg Dießl (joreg) - VVVV Group, 
 * Chris Engler (u7angel) - Muthesius Kunsthochschule, Kiel
 * Natan Sinigaglia (dottore) - Artist
 * Johannes Lemke (readme) 
@@ -19,5 +18,11 @@ The first Teaching Patching Conference happende on October 26th and 27th at NODE
 * Aleksandra Jovanic - Faculty of Fine Arts in Belgrade 
 * Dennis Boleslawski (dennis) - NSYNK Gesellschaft für Kunst und Technik 
 * Matthias Husinsky (motzi) - FH St. Pölten: Department Medien und Digitale Technologien 
+* Joreg Dießl (joreg) - vvvv, 
+* Anton Mezhiborsky (untone) - vvvv
+* Tebjan Halm (tebjan) - vvvv
+* Sebastian Gregor (gregsn) - vvvv
+* Elias Holzer (elias) - vvvv
+
 
 
