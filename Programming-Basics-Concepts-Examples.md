@@ -1,4 +1,3 @@
-# Programming Basics/Concepts+Examples
 * Discuss If region
 * Which terminology is required for teaching vvvv?
 * Teaching: What are the basics? How long it takes?
