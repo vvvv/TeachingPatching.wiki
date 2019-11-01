@@ -8,7 +8,7 @@ ___
 * [[Identify key concepts|Identify-key-concepts]]
 * [[Main Target Groups|Main-Target-Groups]]
 * [[Meetups Come Together|Meetups-Come-Together]]
-* [[Motivation & Encouragement|Motivation-&-Encouragement]]
+* [[Motivation & Encouragement|Motivation-Encouragement]]
 * [[Onboarding|Onboarding]]
 * [[Programming Basics Concepts Examples|Programming-Basics-Concepts-Examples]]
 * [[Structure Generated Content|Structure-Generated-Content]]
