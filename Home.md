@@ -5,7 +5,9 @@ The first Teaching Patching Conference happened on October 26th and 27th at NODE
 1st day:
 - Talks _(would be great to have them here as well)_
 - Come up with topics that should get discussed
-- Clustering of topics: [Clusters](https://github.com/vvvv/TeachingPatching/wiki/Topics-we-clustered)
+- Clustering of topics: [Clusters](https://github.com/vvvv/TeachingPatching/wiki/Topics-we-clustered)  
+  The transcribed contents of this page can be found in the sidebar to the right.
+
 
 2nd day:
 - Work on certain topic clusters. Work groups created specific tasks that would need to get tackled to move a topic forward. 
