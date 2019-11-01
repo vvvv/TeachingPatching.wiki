@@ -1,6 +1,6 @@
 # Topics
 ___
-* [[Webinar|Creating-tutorials-HowTo-Webinar]]
+* [Creating tutorials | HowTos | Webinar](https://github.com/vvvv/TeachingPatching/wiki/Creating-Tutorials-%7C-HowTos-%7C-Webinar)
 * [[Curriculum|Curriculum]]
 * [[Entry Points|Different-entry-points]]
 * [[Difficulties with Gamma|Difficulties-With-Gamma]]
