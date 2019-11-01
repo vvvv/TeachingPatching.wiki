@@ -1,4 +1,3 @@
-# Onboarding
 * Create a 3 minute Pitch about vvvv for a specified industry (CV, physical computing dataviz...)
 * Create / ideate example patcdhes for specific target groups
 * Find use cases gamma excels in and show the world
