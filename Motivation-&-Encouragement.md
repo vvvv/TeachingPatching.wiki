@@ -1,4 +1,3 @@
-# Motivation & Encouragement
 * ???
 * Defining goals & motivation
 * Small rewards in the beginning when baby steps are hard
