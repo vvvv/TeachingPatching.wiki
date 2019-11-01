@@ -1,4 +1,3 @@
-# Identify key concepts
 * What is the difference between short (workshop) and long (semester) teaching?
 * ???
 * Which domain experts to talk to? ??? vvvv excel in
