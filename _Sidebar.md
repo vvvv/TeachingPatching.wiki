@@ -10,6 +10,6 @@ ___
 * [[Meetups Come Together|Meetups-Come-Together]]
 * [Motivation & Encouragement](https://github.com/vvvv/TeachingPatching/wiki/Motivation-&-Encouragement)
 * [[Onboarding|Onboarding]]
+  * [[Suggestions for a better UX to onboard people|Suggestions-for-a-better-UX-to-onboard-people]]
 * [[Programming Basics Concepts Examples|Programming-Basics-Concepts-Examples]]
 * [[Structure Generated Content|Structure-Generated-Content]]
-* [[Suggestions for a better UX to onboard people|Suggestions-for-a-better-UX-to-onboard-people]]
