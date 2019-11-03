@@ -1,3 +1,3 @@
 * Structure lecture, timing
-* Define a curiculum for the first semester of computational design
-* ...
+* Define a curriculum for the first semester of computational design
+* Teaching curriculum ( how should ???)
