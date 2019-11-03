@@ -14,3 +14,4 @@ ___
 * [[Programming Basics Concepts Examples|Programming-Basics-Concepts-Examples]]
 * [[Structure Generated Content|Structure-Generated-Content]]
 * [[PR]]
+* [[Teaching Methods]]
